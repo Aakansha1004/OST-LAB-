@@ -3,11 +3,6 @@
 
 # Hello Git Project
 
-This project prints "Hello, Git" in different programming languages.
-
-## Languages Used:
-- Python
-- Java
-- JavaScript
+This project prints "Hello, Git" in pyhton programming language.
 
 This is a sample project for learning git and github
